@@ -1,0 +1,3 @@
+# Salin menjadi local.properties (file itu TIDAK ikut di-commit)
+SUPABASE_URL=https://xxxxxxxx.supabase.co
+SUPABASE_ANON_KEY=eyJ...anon-public-key...
